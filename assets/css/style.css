@@ -1,0 +1,49 @@
+*{ 
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+ } 
+
+body{ 
+    background-color: #ededed;
+}
+
+
+#todolist li strong{
+    font-size : 24px;
+}/* Card Styling */
+
+
+.main-header{
+    background: linear-gradient(90deg, #1e90ff, #2f4b9a);
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.card{
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card-header{
+    background: linear-gradient(90deg, #1e90ff, #2f4b9a);
+    color: white;
+    font-weight: 600;
+}
+
+.list-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px;
+    padding: 15px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+    border-left: 5px solid #1e90ff;
+}
